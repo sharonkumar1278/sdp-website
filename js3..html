@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seminar Hall Booking - RMK Engineering College</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #222;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      background: linear-gradient(90deg, #b30000, #ff4d4d);
+      padding: 22px;
+      text-align: center;
+      color: white;
+      font-size: 32px;
+      letter-spacing: 1px;
+      font-weight: bold;
+      animation: slideDown 0.8s ease;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 45px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+      animation: floatUp 0.9s ease;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    label {
+      font-size: 19px;
+      font-weight: bold;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 22px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 17px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    select:hover, input:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 10px rgba(179,0,0,0.3);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(90deg, #b30000, #ff4d4d);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: 0.25s ease;
+      font-weight: bold;
+    }
+
+    button:hover {
+      letter-spacing: 1px;
+      transform: scale(1.04);
+      box-shadow: 0 0 12px rgba(255,77,77,0.6);
+    }
+
+    footer {
+      margin-top: 35px;
+      text-align: center;
+      padding: 18px;
+      color: #555;
+      font-size: 15px;
+      animation: fadeIn 1.2s ease;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  RMK ENGINEERING COLLEGE – Seminar Hall Booking
+</header>
+
+<div class="container">
+
+  <label>Select Seminar Hall</label>
+  <select>
+    <option>Seminar Hall 1 – ₹1500/hr</option>
+    <option>Seminar Hall 2 – ₹1800/hr</option>
+    <option>Seminar Hall 3 – ₹2000/hr</option>
+  </select>
+
+  <label>Date of Booking</label>
+  <input type="date" />
+
+  <label>Purpose</label>
+  <input type="text" placeholder="Enter event purpose" />
+
+  <button>Proceed to Book</button>
+
+</div>
+
+<footer>
+  Contact: raghulseminarhall@gmail.com | +91 98765 43210<br>
+  © 2025 Seminar Hall Booking System
+</footer>
+
+</body>
+</html>
